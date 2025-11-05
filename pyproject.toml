@@ -1,0 +1,23 @@
+# ...existing code...
+[project]
+name = "proyectowebscraping"
+version = "0.1.0"
+description = "Proyecto de ejemplo para web scraping en Python"
+authors = [
+    {name = "EmilianoMartinha", email = "emimartinha@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10,<4.0"
+dependencies = [
+    "requests>=2.28",
+    "beautifulsoup4>=4.12",
+    "lxml>=4.9"
+]
+
+[tool.poetry]
+packages = [{include = "proyectowebscraping", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+# ...existing code...
